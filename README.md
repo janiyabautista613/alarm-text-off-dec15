@@ -1,8 +1,8 @@
 # Alarm Clock Text-Off
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-competition-blue)](https://make.fun/competitions/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192)
-[![prize pool](https://img.shields.io/badge/prize-%242-gold)](https://make.fun/competitions/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192)
-[![license MIT](https://img.shields.io/badge/license-MIT-green)](https://make.fun/competitions/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192)
+[![make.fun](https://make.fun/badge/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192.svg)](https://make.fun/competitions/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192)
+[![rank](https://make.fun/badge/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192/janiyabautista613/alarm-text-off-dec15/rank.svg)](https://make.fun/competitions/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192)
+[![reward](https://make.fun/badge/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192/janiyabautista613/alarm-text-off-dec15/reward.svg)](https://make.fun/competitions/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192)
 
 Entry for **The 5 A.M. Alarm Clock Text-Off** on make.fun: the funniest
 one-line text an alarm clock could send its owner at 5 A.M.
